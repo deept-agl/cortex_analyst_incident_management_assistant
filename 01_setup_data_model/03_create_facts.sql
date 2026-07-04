@@ -2,6 +2,8 @@
   CORTEX ANALYST INCIDENT MANAGEMENT ASSISTANT — SETUP SCRIPT
   Creates all facts and loads sample data using a generator code.
 =============================================================================*/
+USE WAREHOUSE CORTEX_DEMO_WH;
+USE SCHEMA CORTEX_DEMO_DB.DWH_SCHEMA;
 
 CREATE OR REPLACE TABLE INCIDENT_FACT (
     INCIDENT_ID             VARCHAR PRIMARY KEY,
