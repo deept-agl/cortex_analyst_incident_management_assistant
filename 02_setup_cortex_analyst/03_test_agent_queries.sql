@@ -85,7 +85,7 @@ SELECT f.value:text::STRING AS ANSWER FROM RESP, LATERAL FLATTEN(input => R:cont
 -
 -- KEY INSIGHT:
 -- The semantic view provides:
--- 1. Business-friendly names (synonyms) so users can say "revenue" or "sales" or "amount"
+-- 1. Business-friendly names (synonyms) so users can say "issues" or "incident" or "tasks"
 -- 2. Pre-defined metrics with correct aggregation (SUM, AVG, COUNT)
 -- 3. Relationships between tables so joins are automatic
 -- 4. The Agent handles multi-turn conversations via threads in CoWork

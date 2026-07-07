@@ -1,14 +1,9 @@
 /*=============================================================================
 CORTEX ANALYST — Natural Language to SQL
-  
   Enterprise Value: Business users ask questions in plain English and get
   accurate SQL + results. No SQL knowledge required. The semantic view
   defines business logic so the AI generates correct queries every time.
   
-  Components:
-    - CREATE SEMANTIC VIEW: Define metrics, dimensions, relationships
-    - CREATE AGENT: Build conversational interface with Analyst tool
-    - DATA_AGENT_RUN: Test the agent from SQL
 =============================================================================*/
 
 USE WAREHOUSE CORTEX_DEMO_WH;
